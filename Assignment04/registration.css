@@ -1,0 +1,64 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.box {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(108, 108, 173);
+}
+
+.login-form {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    width: 30vw;
+    padding: 40px 30px;
+    border-radius: 15px;
+}
+
+.login-form .top {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-form .top h3 {
+    color: rgb(56, 45, 45);
+    font-weight: bold;
+}
+
+.login-form .top h4 {
+    color: rgb(130, 130, 130);
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.login-form .mb-3 label {
+    color: rgb(56, 45, 45);
+    font-weight: 600;
+}
+.login-form .mb-3 input{
+    background-color: white;
+    color: black;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #647dee;
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+}
+.login-form p{
+    color: rgb(114, 77, 77);
+}
+.login-form .bottom{
+    display: flex;
+    margin-top: 5%;
+    margin-left: 15%;
+}

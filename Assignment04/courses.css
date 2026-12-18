@@ -1,0 +1,464 @@
+/* 1. Reset & Base Theme (Same as About Us page) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    line-height: 1.6;
+    background-color: #121d31;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* 2. Header & Navbar (Same as About Us page) */
+
+header {
+    background: #163459;
+    border-bottom: 1px solid #1e2a45;
+    padding: 14px 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.brand-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: blue;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 6px 14px;
+    border-radius: 6px;
+}
+
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+.nav-links a.active-nav {
+    background: #2563eb;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 14px;
+    color: #e2e8f0;
+}
+
+
+/* 3. Hero Banner & Search Bar */
+
+.hero-banner {
+    background: #111786;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero-banner h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.hero-banner h1 span {
+    color: #7dd3fc;
+}
+
+.hero-banner p {
+    max-width: 600px;
+    margin: 0 auto 28px auto;
+    color: #dbeafe;
+    font-size: 16px;
+}
+
+.search-bar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 1px solid #2b3a55;
+    background-color: #172337;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.search-bar input::placeholder {
+    color: #94a3b8;
+    opacity: 1;
+}
+
+.search-bar button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background-color: #3b82f6;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: #2563eb;
+}
+
+
+/* 4. Courses Layout (Sidebar + Grid) */
+
+.courses-area {
+    background-color: #121d31;
+    padding: 50px 0 70px 0;
+}
+
+.courses-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+}
+
+
+/* Sidebar */
+
+.sidebar {
+    width: 220px;
+    flex-shrink: 0;
+}
+
+.filter-group {
+    margin-bottom: 24px;
+}
+
+.filter-group h4 {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #cbd5e1;
+    margin-bottom: 10px;
+}
+
+.filter-item {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 6px;
+}
+
+.filter-item:hover {
+    background-color: #172337;
+}
+
+.filter-item.active-filter {
+    background-color: #172337;
+    border: 1px solid #2b3a55;
+    color: #6996de;
+    font-weight: bold;
+}
+
+.sidebar-image img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+
+/* Courses Right Column */
+
+.courses-main {
+    flex: 1;
+}
+
+.courses-count {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-bottom: 16px;
+}
+
+.courses-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+/* Individual Course Card */
+
+.course-card {
+    flex: 0 1 calc(33.333% - 14px);
+    min-width: 225px;
+    background-color: #172337;
+    border: 1px solid #2b3a55;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Simple Solid Top Banner inside Each Card */
+
+.card-top {
+    position: relative;
+    padding: 36px 20px 24px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.bg-ac {
+    background-color: #2563eb;
+}
+
+.bg-mc {
+    background-color: #c25934;
+}
+
+.bg-esd {
+    background-color: #7e2282;
+}
+
+.bg-bda {
+    background-color: #6f663f;
+}
+
+.bg-itiss {
+    background-color: #247a87;
+}
+
+.featured-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #f4be55;
+    color: #121d31;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 3px 10px;
+    border-radius: 12px;
+}
+
+.banner-small {
+    font-size: 14px;
+    color: #f1f5f9;
+}
+
+.banner-big {
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 1.1;
+}
+
+
+/* Card Body */
+
+.card-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.category-tag {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #213351;
+    color: #6996de;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.card-body h3 {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.card-desc {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-bottom: 14px;
+}
+
+.card-duration {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-bottom: 16px;
+}
+
+.card-footer {
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid #2b3a55;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+
+.price-text {
+    color: #6996de;
+}
+
+.details-link {
+    color: #6996de;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.details-link:hover {
+    text-decoration: underline;
+}
+
+
+/* 5. Footer (Same as About Us page) */
+
+footer {
+    background: #0e1930;
+    border-top: 1px solid #1e2a45;
+    padding: 50px 0 24px 0;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+    padding-bottom: 36px;
+    border-bottom: 1px solid #1e2a45;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 210px;
+}
+
+.footer-col h4 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.footer-col p {
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-form input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background-color: #1a2438;
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer-form button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #6996de;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 20px;
+    font-size: 13px;
+}
+
+
+/* 6. Mobile-Friendly Adjustments */
+
+@media (max-width: 850px) {
+    .courses-layout {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+    }
+    .course-card {
+        flex: 1 1 250px;
+    }
+    .hero-banner h1 {
+        font-size: 32px;
+    }
+    .search-bar {
+        flex-direction: column;
+    }
+}
