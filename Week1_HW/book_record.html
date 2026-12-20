@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Records</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div style="width: 40%; margin: auto;">
+
+            <div class="row mt-4">
+                <label for="inputId" class="col-sm-3 col-form-label">Book ID</label>
+                <div class="col-sm-9">
+                    <input type="number" class="form-control" id="inputId" placeholder="Book ID" />
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <label for="inputName" class="col-sm-3 col-form-label">Name</label>
+                <div class="col-sm-9">
+                    <input type="text" class="form-control" id="inputName" placeholder="Book name" />
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <label for="inputAuthor" class="col-sm-3 col-form-label">Author</label>
+                <div class="col-sm-9">
+                    <input type="text" class="form-control" id="inputAuthor" placeholder="Author name" />
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <label for="inputType" class="col-sm-3 col-form-label">Type</label>
+                <div class="col-sm-9">
+                    <select class="form-select" id="inputType">
+                        <option value="">Select Type</option>
+                        <option>Fiction</option>
+                        <option>Non-Fiction</option>
+                        <option>Science</option>
+                        <option>Technology</option>
+                        <option>Education</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <label for="inputPrice" class="col-sm-3 col-form-label">Price</label>
+                <div class="col-sm-9">
+                    <input type="number" class="form-control" id="inputPrice" placeholder="Book price" />
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-sm-9 offset-sm-3">
+                    <button type="button" class="btn btn-primary w-100" onclick="saveBook()">Add Book</button>
+                </div>
+            </div>
+
+        </div>
+
+        <table class="table table-hover mt-5">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Author</th>
+                    <th>Type</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+
+            <tbody id="tbody_id"></tbody>
+
+            <tfoot>
+                <tr>
+                    <th colspan="4" class="text-end">Total</th>
+                    <th id="total">0</th>
+                </tr>
+            </tfoot>
+        </table>
+
+    </div>
+
+    <script>
+        let total = 0;
+
+        function saveBook() {
+
+            const id = document.getElementById("inputId").value;
+            const name = document.getElementById("inputName").value;
+            const author = document.getElementById("inputAuthor").value;
+            const type = document.getElementById("inputType").value;
+            const price = Number(document.getElementById("inputPrice").value);
+
+            if (!id || !name || !author || !type || !document.getElementById("inputPrice").value || price < 0) {
+                alert("Please enter all book details");
+                return;
+            }
+
+            const tbody = document.getElementById("tbody_id");
+
+            const row = `<tr>
+                <td>${id}</td>
+                <td>${name}</td>
+                <td>${author}</td>
+                <td>${type}</td>
+                <td>${price}</td>
+            </tr>`;
+
+            tbody.innerHTML += row;
+
+            total += price;
+
+            document.getElementById("total").innerHTML = total;
+
+            document.getElementById("inputId").value = "";
+            document.getElementById("inputName").value = "";
+            document.getElementById("inputAuthor").value = "";
+            document.getElementById("inputType").value = "";
+            document.getElementById("inputPrice").value = "";
+
+        }
+    </script>
+
+</body>
+
+</html>
