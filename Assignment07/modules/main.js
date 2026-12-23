@@ -200,7 +200,7 @@ async function main() {
         const affected = await deleteModule(6)
         console.log("Rows Affected: ", affected)
 
-        console.log("---- After Delete ----")
+        console.log("---- After Delete -----")
         const modulesAfter = await getAllModules()
         displayModules(modulesAfter)
 
